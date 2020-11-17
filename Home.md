@@ -1,3 +1,5 @@
+♥ HoChU pEcHeNiE ♥
+
 Welcome to the LUBLU-MAMU-I-PAPU wiki!
 
 ---
